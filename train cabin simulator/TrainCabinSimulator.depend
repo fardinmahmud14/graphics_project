@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1781058318 source:c:\users\fardi\downloads\traincabinsimulator_opengl_glut_codeblocks_fixed\main.cpp
+	<windows.h>
+	<GL/glut.h>
+	<cmath>
+	<cstdio>
+	<cstdlib>
+	<cstring>
+
+1781058957 source:c:\users\fardi\downloads\train cabin simulator\main.cpp
+	<windows.h>
+	<GL/glut.h>
+	<cmath>
+	<cstdio>
+	<cstdlib>
+	<cstring>
+
+1781058957 source:c:\users\fardi\onedrive\desktop\train cabin simulator\main.cpp
+	<windows.h>
+	<GL/glut.h>
+	<cmath>
+	<cstdio>
+	<cstdlib>
+	<cstring>
+
